@@ -1,0 +1,34 @@
+# Local data: never publish receipts, OCR output, or household inventory.
+/kitchen_inventory.db
+/kitchen_inventory.db-*
+/*.sqlite
+/*.sqlite3
+/receipt_drop/
+/receipt_processed/
+/receipts/
+/grocery_config.py
+/CostcoTest.pdf
+/IMG_9487.heic
+/manager.py
+/seed_recipes.py
+/recipes.py
+/import_circular.py
+/bulk_scraper.py
+/recipe_bot.py
+/scanner.py
+/migrate_sales.py
+/templates/
+
+# Local environment and generated files.
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+!.env.example
+*.log
+
+# Personal and legacy utilities can contain household data or stale sample deals.
+# Personal Linux service configuration contains machine-specific paths.
+/groceryapp.service
