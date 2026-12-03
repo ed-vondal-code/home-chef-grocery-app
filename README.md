@@ -114,6 +114,13 @@ GitHub Actions runs this focused test suite for pushes and pull requests.
 The web app is in `app.py`; receipt handling is in `watch_receipts.py`; flyer
 collection is in `scraper_playwright.py`. `requirements.txt` lists Python
 dependencies. Household-specific seed data and older experimental scripts are
-intentionally excluded. No license has been selected; viewing the public
-repository does not grant reuse or redistribution rights. Choose a license
-before publishing if you want others to reuse the code.
+intentionally excluded.
+
+## License
+
+The project is under the custom **Home Chef Grocery App Non-Commercial
+License** in `LICENSE`. Personal and other non-commercial use is allowed;
+commercial use requires prior written permission. This is a source-available
+license, not an OSI-approved open-source license. The license covers only
+material owned by the copyright holder, not third-party content, trademarks,
+or recipe-site content.
